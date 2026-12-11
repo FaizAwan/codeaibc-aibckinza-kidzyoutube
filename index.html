@@ -3,168 +3,445 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels</title>
-<meta name="description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels. Pixar and Cocomelon-inspired designs with custom titles and topics. Download in PNG or JPG.">
+<title>KidzTube | Kid-Safe Video Platform for Children</title>
+<meta name="description" content="KidzTube is a kid-safe video platform with parental controls, curated content, and a playful YouTube Kids-inspired experience for children aged 4-12.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<meta name="author" content="Kids Thumbnail Generator">
-<meta name="theme-color" content="#ff6b6b">
-<link rel="canonical" href="https://example.com/kids-thumbnail-generator/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff6b6b'/%3E%3Cpath d='M40 40 L60 40 L60 60 L40 60 Z' fill='white'/%3E%3C/svg%3E">
+<meta name="author" content="KidzTube">
+<meta name="theme-color" content="#ff0000">
+<link rel="canonical" href="https://example.com/kidzTube/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%23ff0000'/%3E%3Cpath d='M45 30 L55 30 L55 50 L45 50 Z M40 45 L60 45 L50 65 Z' fill='white'/%3E%3C/svg%3E">
 <link rel="preload" as="style" href="css/style.css">
 <link rel="stylesheet" href="css/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<meta property="og:title" content="Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels">
-<meta property="og:description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels. Pixar and Cocomelon-inspired designs with custom titles and topics.">
+<meta property="og:title" content="KidzTube | Kid-Safe Video Platform for Children">
+<meta property="og:description" content="KidzTube is a kid-safe video platform with parental controls, curated content, and a playful YouTube Kids-inspired experience for children aged 4-12.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://example.com/kids-thumbnail-generator/">
-<meta property="og:image" content="https://example.com/og-thumbnail.jpg">
+<meta property="og:url" content="https://example.com/kidzTube/">
+<meta property="og:image" content="https://example.com/og-kidzTube.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels">
-<meta name="twitter:description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels.">
-<meta name="twitter:image" content="https://example.com/og-thumbnail.jpg">
+<meta name="twitter:title" content="KidzTube | Kid-Safe Video Platform for Children">
+<meta name="twitter:description" content="KidzTube is a kid-safe video platform with parental controls, curated content, and a playful YouTube Kids-inspired experience.">
+<meta name="twitter:image" content="https://example.com/og-kidzTube.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Kids YouTube Thumbnail Generator",
-  "url": "https://example.com/kids-thumbnail-generator/",
-  "description": "Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels with custom titles and topics. Pixar and Cocomelon-inspired designs.",
-  "applicationCategory": "GraphicsApplication",
+  "name": "KidzTube",
+  "url": "https://example.com/kidzTube/",
+  "description": "Kid-safe video platform with parental controls, curated content, and a playful experience for children aged 4-12.",
+  "applicationCategory": "EntertainmentApplication",
   "operatingSystem": "Web Browser",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Children aged 4-12 and parents"
+  },
+  "featureList": [
+    "Kid-safe curated video content",
+    "Parental controls with PIN protection",
+    "Kid profiles with age-based filtering",
+    "Screen time management",
+    "No public comments",
+    "Verified kid-safe badges"
+  ],
   "offers": {
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD"
-  },
-  "featureList": [
-    "Custom topic and video title inputs",
-    "Real-time thumbnail preview",
-    "PNG and JPG download",
-    "16:9 YouTube thumbnail aspect ratio",
-    "Pixar and Cocomelon-inspired style"
-  ],
-  "audience": {
-    "@type": "Audience",
-    "audienceType": "YouTube content creators for kids"
   }
 }
 </script>
 </head>
 <body>
-<header class="site-header">
-<div class="container header-inner">
-<div class="logo">
-<span class="logo-icon" aria-hidden="true">🎨</span>
-<span class="logo-text">KidsThumb</span>
-</div>
-<div class="hero">
-<h1>Kids YouTube Thumbnail Generator</h1>
-<p class="tagline">Create vibrant, Pixar-style 3D animated thumbnails for kids' channels. Custom titles, magical scenes, instant download.</p>
-</div>
-<a href="#generator" class="btn btn-primary btn-large">Start Creating</a>
-</div>
-</header>
+<div id="app">
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<section id="generator" class="generator-section">
-<div class="container">
-<div class="generator-grid">
-<div class="form-card">
-<h2>Create Your Thumbnail</h2>
-<form id="thumbnail-form">
-<div class="form-group">
-<label for="topic">Video Topic <span class="required" aria-hidden="true">*</span></label>
-<input type="text" id="topic" name="topic" required minlength="2" maxlength="60" placeholder="e.g. Giant Glowing Toy Dinosaur" aria-describedby="topic-hint topic-error">
-<span id="topic-hint" class="hint" aria-hidden="true">What is your video about?</span>
-<span id="topic-error" class="error-message" aria-live="polite"></span>
-</div>
-<div class="form-group">
-<label for="title">Video Title <span class="required" aria-hidden="true">*</span></label>
-<input type="text" id="title" name="title" required minlength="5" maxlength="100" placeholder="e.g. Meet the Magic Dinosaur! 🦖" aria-describedby="title-hint title-error">
-<span id="title-hint" class="hint" aria-hidden="true">The bold text that appears on your thumbnail</span>
-<span id="title-error" class="error-message" aria-live="polite"></span>
-</div>
-<div class="form-actions">
-<button type="button" id="btn-regenerate" class="btn btn-secondary">Regenerate Preview</button>
-<button type="button" id="btn-reset" class="btn btn-outline">Reset</button>
-</div>
-<div class="consent-note" id="consent-note" role="region" aria-label="Storage preference">
-<p><input type="checkbox" id="remember-prefs" name="remember-prefs" class="checkbox-input">
-<label for="remember-prefs">Remember my last topic and title (saved only in your browser)</label></p>
-</div>
-</form>
-</div>
-<div class="preview-card">
-<div class="preview-header">
-<h3>Thumbnail Preview</h3>
-<div class="preview-status" id="preview-status" aria-live="polite">Ready</div>
-</div>
-<div class="preview-container" role="region" aria-label="Generated thumbnail preview">
-<canvas id="preview-canvas" width="1920" height="1080" aria-label="Kids YouTube thumbnail preview - customizable topic and title"></canvas>
-<div class="loading-overlay" id="loading-overlay">
-<div class="spinner" aria-hidden="true"></div>
-<p>Generating your magical thumbnail...</p>
-</div>
-</div>
-<div class="download-actions">
-<button type="button" id="btn-download-png" class="btn btn-success" aria-label="Download thumbnail as PNG">
-<span class="btn-icon" aria-hidden="true">⬇</span> Download PNG
-</button>
-<button type="button" id="btn-download-jpg" class="btn btn-secondary" aria-label="Download thumbnail as JPG">
-<span class="btn-icon" aria-hidden="true">⬇</span> Download JPG
-</button>
-</div>
-<div class="preview-specs">
-<p><strong>16:9</strong> • YouTube optimized • High resolution</p>
-</div>
-</div>
-</div>
-</div>
-</section>
+  <!-- Top Navigation -->
+  <header class="top-nav" id="top-nav">
+    <div class="nav-container">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
 
-<section class="features-section">
-<div class="container">
-<h2>Why KidsThumbs?</h2>
-<div class="features-grid">
-<article class="feature-card">
-<div class="feature-icon" aria-hidden="true">✨</div>
-<h4>Pixar-Inspired Style</h4>
-<p>Cheerful 3D cartoon characters, vibrant colors, and magical scenes that grab attention.</p>
-</article>
-<article class="feature-card">
-<div class="feature-icon" aria-hidden="true">🎯</div>
-<h4>YouTube Optimized</h4>
-<p>Perfect 16:9 composition using the rule of thirds, designed for click-through rates.</p>
-</article>
-<article class="feature-card">
-<div class="feature-icon" aria-hidden="true">⚡</div>
-<h4>Instant Download</h4>
-<p>Generate and download your thumbnail in seconds. No design skills required.</p>
-</article>
-</div>
-</div>
-</section>
+      <a href="#" class="logo" aria-label="KidzTube Home">
+        <div class="logo-icon" aria-hidden="true">▶</div>
+        <span class="logo-text">KidzTube</span>
+      </a>
 
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>&copy; 2024 KidsThumbs. Made with ❤️ for kids' content creators.</p>
-<nav class="footer-nav">
-<a href="#generator">Generator</a>
-<a href="#">Privacy</a>
-<a href="#">Terms</a>
-</nav>
-</div>
-</footer>
+      <div class="search-wrapper">
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Search videos..." aria-label="Search videos" autocomplete="off">
+          <button class="voice-search" id="voice-search" aria-label="Voice search">
+            <span aria-hidden="true">🎤</span>
+          </button>
+          <div class="search-suggestions" id="search-suggestions" role="listbox" aria-label="Search suggestions"></div>
+        </div>
+      </div>
 
-<div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
-<div class="toast-content">
-<span class="toast-icon" aria-hidden="true">✅</span>
-<span class="toast-message" id="toast-message">Thumbnail downloaded!</span>
-</div>
-<button class="toast-close" id="toast-close" aria-label="Dismiss">×</button>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="profile-switcher" aria-label="Switch kid profile" aria-haspopup="true">
+          <span class="profile-avatar" id="profile-avatar" aria-hidden="true">👦</span>
+          <span class="visually-hidden">Profile switcher</span>
+        </button>
+        <button class="nav-icon-btn" id="notifications-btn" aria-label="Parent notifications" aria-haspopup="true">
+          <span aria-hidden="true">𔔬</span>
+          <span class="notification-badge" id="notification-badge">0</span>
+        </button>
+        <button class="nav-icon-btn parent-lock-btn" id="parent-lock" aria-label="Parental controls" aria-haspopup="true">
+          <span aria-hidden="true">🔒</span>
+          <span class="visually-hidden">Parent lock</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Left Sidebar -->
+  <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="sidebar-header">
+      <button class="sidebar-close" id="sidebar-close" aria-label="Close navigation">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+    <ul class="sidebar-nav" role="navigation">
+      <li><a href="#" class="sidebar-link active" data-view="home" aria-current="page">Home</a></li>
+      <li><a href="#" class="sidebar-link" data-view="home">Explore</a></li>
+      <li><a href="#" class="sidebar-link" data-view="home">Learning</a></li>
+      <li><a href="#" class="sidebar-link" data-view="home">Music</a></li>
+      <li><a href="#" class="sidebar-link" data-view="home">Bedtime</a></li>
+      <li class="sidebar-divider"></li>
+      <li><a href="#" class="sidebar-link parent-dashboard-link" data-view="dashboard">Parent Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar Overlay -->
+  <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
+
+  <!-- Main Content -->
+  <main id="main-content" role="main">
+
+    <!-- Home View -->
+    <section id="view-home" class="view" data-view="home" aria-label="Home page">
+      <div class="container">
+        <!-- Category Pills -->
+        <div class="category-bar">
+          <div class="category-scroll">
+            <button class="category-pill active" data-category="all">All</button>
+            <button class="category-pill" data-category="cartoons">Cartoons</button>
+            <button class="category-pill" data-category="learning">Learning & ABCs</button>
+            <button class="category-pill" data-category="nursery">Nursery Rhymes</button>
+            <button class="category-pill" data-category="science">Science & Space</button>
+            <button class="category-pill" data-category="art">Art & Crafts</button>
+            <button class="category-pill" data-category="bedtime">Bedtime Stories</button>
+            <button class="category-pill" data-category="gaming">Gaming (Kid-Safe)</button>
+            <button class="category-pill" data-category="music">Music</button>
+          </div>
+        </div>
+
+        <!-- Video Grid -->
+        <div class="video-grid" id="video-grid" role="grid" aria-label="Video recommendations">
+          <!-- Videos injected by JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" style="display:none;">
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <h2>No videos found</h2>
+          <p>Try a different search or category.</p>
+          <button class="btn btn-primary" onclick="app.resetFilters()">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch View -->
+    <section id="view-watch" class="view" style="display:none;" data-view="watch" aria-label="Video player page">
+      <div class="watch-container">
+        <!-- Video Player Section -->
+        <div class="watch-main">
+          <div class="player-wrapper">
+            <div class="video-player" id="video-player">
+              <video id="main-video" class="video-element" preload="metadata" poster="" aria-label="Video player">
+                <source id="video-source" src="" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <div class="player-overlay" id="player-overlay">
+                <button class="play-btn" id="play-btn" aria-label="Play video">
+                  <span aria-hidden="true">▶</span>
+                </button>
+                <div class="loading-spinner" id="video-loading" style="display:none;"></div>
+              </div>
+              <div class="player-controls" id="player-controls">
+                <div class="controls-row">
+                  <button class="control-btn" id="btn-play-pause" aria-label="Play/Pause" aria-pressed="false">
+                    <span aria-hidden="true">▶</span>
+                  </button>
+                  <div class="progress-wrapper">
+                    <input type="range" id="video-progress" min="0" max="100" value="0" aria-label="Video progress">
+                  </div>
+                  <button class="control-btn" id="btn-volume" aria-label="Volume" aria-pressed="false">
+                    <span aria-hidden="true">🔊</span>
+                  </button>
+                  <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.7" aria-label="Volume">
+                  <button class="control-btn" id="btn-speed" aria-label="Playback speed">
+                    <span>1×</span>
+                  </button>
+                  <button class="control-btn" id="btn-theater" aria-label="Theater mode">
+                    <span aria-hidden="true">🖥</span>
+                  </button>
+                  <button class="control-btn" id="btn-fullscreen" aria-label="Fullscreen">
+                    <span aria-hidden="true">⛶</span>
+                  </button>
+                </div>
+                <div class="controls-row">
+                  <span class="time-display" id="current-time">0:00</span>
+                  <span class="time-display" id="duration">0:00</span>
+                </div>
+              </div>
+              <!-- Screen Lock Overlay -->
+              <div class="screen-lock" id="screen-lock" style="display:none;">
+                <div class="lock-content">
+                  <div class="lock-icon" aria-hidden="true">🔒</div>
+                  <h3>Screen Locked</h3>
+                  <p>Double tap or hold to unlock</p>
+                  <div class="unlock-hint" id="unlock-hint">Hold 2 seconds</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Video Info -->
+            <div class="video-info">
+              <div class="engagement-bar">
+                <div class="channel-info">
+                  <img class="channel-avatar" id="channel-avatar" src="" alt="" width="48" height="48">
+                  <div class="channel-details">
+                    <h3 id="video-channel">Channel Name</h3>
+                    <span class="verified-badge" id="verified-badge" aria-label="Verified Kid-Safe">✓ Verified Kid-Safe</span>
+                  </div>
+                </div>
+                <button class="btn btn-outline btn-sm" id="btn-subscribe" aria-label="Subscribe to channel">
+                  <span aria-hidden="true">+</span> Subscribe
+                </button>
+              </div>
+
+              <h1 id="video-title">Video Title</h1>
+
+              <div class="video-meta">
+                <span id="video-views">0 views</span>
+                <span>•</span>
+                <span id="video-age">Today</span>
+              </div>
+
+              <div class="reactions">
+                <button class="reaction-btn" data-reaction="like" aria-label="Like">
+                  <span aria-hidden="true">👍</span> Like
+                </button>
+                <button class="reaction-btn" data-reaction="love" aria-label="Love">
+                  <span aria-hidden="true">❤️</span> Love
+                </button>
+                <button class="reaction-btn" data-reaction="laugh" aria-label="Laugh">
+                  <span aria-hidden="true">😂</span> Laugh
+                </button>
+                <button class="reaction-btn" data-reaction="wow" aria-label="Wow">
+                  <span aria-hidden="true">😮</span> Wow
+                </button>
+              </div>
+
+              <div class="video-actions">
+                <button class="btn btn-outline" id="btn-share" aria-label="Share video">
+                  <span aria-hidden="true">🔗</span> Share
+                </button>
+                <button class="btn btn-outline" id="btn-block" aria-label="Block this video/channel">
+                  <span aria-hidden="true">🚫</span> Block
+                </button>
+              </div>
+
+              <div class="comments-disabled">
+                <p>Comments are turned off for kid safety.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Up Next Sidebar -->
+          <aside class="up-next" id="up-next">
+            <div class="up-next-header">
+              <h3>Up Next</h3>
+              <label class="autoplay-toggle">
+                <input type="checkbox" id="autoplay-toggle" checked>
+                <span class="autoplay-slider"></span>
+                <span class="autoplay-label">Autoplay</span>
+              </label>
+            </div>
+            <div class="up-next-list" id="up-next-list" role="list" aria-label="Up next videos">
+              <!-- Injected by JS -->
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parental Gate Modal -->
+    <div class="modal-overlay" id="parental-gate-modal" style="display:none;" role="dialog" aria-modal="true" aria-label="Parental controls">
+      <div class="modal-container">
+        <div class="modal-header">
+          <h2>Parental Controls</h2>
+          <button class="modal-close" id="gate-close" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <p class="gate-instruction">Enter your 4-digit PIN to access parental settings</p>
+          <div class="pin-entry" id="pin-entry">
+            <div class="pin-dots">
+              <span class="pin-dot" id="pin-dot-1"></span>
+              <span class="pin-dot" id="pin-dot-2"></span>
+              <span class="pin-dot" id="pin-dot-3"></span>
+              <span class="pin-dot" id="pin-dot-4"></span>
+            </div>
+            <div class="pin-keypad">
+              <button class="pin-key" data-digit="1">1</button>
+              <button class="pin-key" data-digit="2">2</button>
+              <button class="pin-key" data-digit="3">3</button>
+              <button class="pin-key" data-digit="4">4</button>
+              <button class="pin-key" data-digit="5">5</button>
+              <button class="pin-key" data-digit="6">6</button>
+              <button class="pin-key" data-digit="7">7</button>
+              <button class="pin-key" data-digit="8">8</button>
+              <button class="pin-key" data-digit="9">9</button>
+              <button class="pin-key" data-action="cancel">⌫</button>
+              <button class="pin-key" data-digit="0">0</button>
+              <button class="pin-key" data-action="clear">C</button>
+            </div>
+          </div>
+          <div class="gate-math" id="gate-math" style="display:none;">
+            <p class="gate-instruction">Or solve this math problem:</p>
+            <div class="math-problem" id="math-problem">7 × 8 = ?</div>
+            <input type="text" id="math-answer" maxlength="3" placeholder="?" aria-label="Math answer">
+          </div>
+          <p id="gate-error" class="gate-error" style="display:none;">Incorrect PIN. Try again.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Parent Dashboard Modal -->
+    <div class="modal-overlay" id="parent-dashboard-modal" style="display:none;" role="dialog" aria-modal="true" aria-label="Parent Dashboard">
+      <div class="modal-container dashboard-modal">
+        <div class="modal-header">
+          <h2>Parent Dashboard</h2>
+          <button class="modal-close" id="dashboard-close" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="dashboard-tabs">
+            <button class="tab-btn active" data-tab="profiles">Kid Profiles</button>
+            <button class="tab-btn" data-tab="settings">Content & Screen Time</button>
+            <button class="tab-btn" data-tab="history">Watch History</button>
+            <button class="tab-btn" data-tab="blocked">Blocked List</button>
+          </div>
+
+          <!-- Profiles Tab -->
+          <div class="tab-panel active" id="tab-profiles">
+            <h3>Kid Profiles (max 4)</h3>
+            <div class="profiles-list" id="profiles-list">
+              <!-- Injected by JS -->
+            </div>
+            <button class="btn btn-primary btn-sm" id="btn-add-profile">+ Add Profile</button>
+          </div>
+
+          <!-- Settings Tab -->
+          <div class="tab-panel" id="tab-settings">
+            <h3>Content Settings</h3>
+            <div class="setting-row">
+              <label>Content Filter</label>
+              <select id="content-filter">
+                <option value="age-based">Age-Based Auto-Filter</option>
+                <option value="approved-only">Approved Content Only</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Search</label>
+              <select id="search-toggle">
+                <option value="enabled">Enabled</option>
+                <option value="disabled">Disabled</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Autoplay</label>
+              <select id="autoplay-setting">
+                <option value="enabled">Enabled</option>
+                <option value="disabled">Disabled</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Daily Screen Time Limit</label>
+              <select id="screen-time-limit">
+                <option value="15">15 minutes</option>
+                <option value="30">30 minutes</option>
+                <option value="60">60 minutes</option>
+                <option value="none">Unlimited</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Parental PIN</label>
+              <input type="text" id="parental-pin" maxlength="4" placeholder="Set 4-digit PIN">
+            </div>
+          </div>
+
+          <!-- History Tab -->
+          <div class="tab-panel" id="tab-history">
+            <h3>Watch History</h3>
+            <div class="history-list" id="history-list">
+              <!-- Injected by JS -->
+            </div>
+            <button class="btn btn-outline btn-sm" id="btn-clear-history">Clear History</button>
+          </div>
+
+          <!-- Blocked Tab -->
+          <div class="tab-panel" id="tab-blocked">
+            <h3>Blocked Videos & Channels</h3>
+            <div class="blocked-list" id="blocked-list">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Time's Up Overlay -->
+    <div class="time-up-overlay" id="time-up-overlay" style="display:none;" role="dialog" aria-modal="true" aria-label="Screen time limit reached">
+      <div class="time-up-content">
+        <div class="time-up-icon" aria-hidden="true">⏰</div>
+        <h2>Time's Up!</h2>
+        <p>Great watching today. Time to play outside or read a book.</p>
+        <p class="time-up-timer" id="time-up-timer">Come back tomorrow for more fun!</p>
+        <button class="btn btn-primary" id="btn-time-up-ok">OK, I'll play outside</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2024 KidzTube. Made with ❤️ for kids and parents.</p>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">For Parents</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
+    <div class="toast-content">
+      <span class="toast-icon" aria-hidden="true">✅</span>
+      <span class="toast-message" id="toast-message">Action completed</span>
+    </div>
+    <button class="toast-close" id="toast-close" aria-label="Dismiss">×</button>
+  </div>
 </div>
 
 <script src="js/app.js"></script>
