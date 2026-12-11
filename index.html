@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels</title>
+<meta name="description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels. Pixar and Cocomelon-inspired designs with custom titles and topics. Download in PNG or JPG.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Kids Thumbnail Generator">
+<meta name="theme-color" content="#ff6b6b">
+<link rel="canonical" href="https://example.com/kids-thumbnail-generator/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff6b6b'/%3E%3Cpath d='M40 40 L60 40 L60 60 L40 60 Z' fill='white'/%3E%3C/svg%3E">
+<link rel="preload" as="style" href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels">
+<meta property="og:description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels. Pixar and Cocomelon-inspired designs with custom titles and topics.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://example.com/kids-thumbnail-generator/">
+<meta property="og:image" content="https://example.com/og-thumbnail.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kids YouTube Thumbnail Generator | Pixar-Style Thumbnails for Kids Channels">
+<meta name="twitter:description" content="Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels.">
+<meta name="twitter:image" content="https://example.com/og-thumbnail.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Kids YouTube Thumbnail Generator",
+  "url": "https://example.com/kids-thumbnail-generator/",
+  "description": "Create vibrant, high-energy 3D animated YouTube thumbnails for kids' channels with custom titles and topics. Pixar and Cocomelon-inspired designs.",
+  "applicationCategory": "GraphicsApplication",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Custom topic and video title inputs",
+    "Real-time thumbnail preview",
+    "PNG and JPG download",
+    "16:9 YouTube thumbnail aspect ratio",
+    "Pixar and Cocomelon-inspired style"
+  ],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "YouTube content creators for kids"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<div class="logo">
+<span class="logo-icon" aria-hidden="true">🎨</span>
+<span class="logo-text">KidsThumb</span>
+</div>
+<div class="hero">
+<h1>Kids YouTube Thumbnail Generator</h1>
+<p class="tagline">Create vibrant, Pixar-style 3D animated thumbnails for kids' channels. Custom titles, magical scenes, instant download.</p>
+</div>
+<a href="#generator" class="btn btn-primary btn-large">Start Creating</a>
+</div>
+</header>
+
+<section id="generator" class="generator-section">
+<div class="container">
+<div class="generator-grid">
+<div class="form-card">
+<h2>Create Your Thumbnail</h2>
+<form id="thumbnail-form">
+<div class="form-group">
+<label for="topic">Video Topic <span class="required" aria-hidden="true">*</span></label>
+<input type="text" id="topic" name="topic" required minlength="2" maxlength="60" placeholder="e.g. Giant Glowing Toy Dinosaur" aria-describedby="topic-hint topic-error">
+<span id="topic-hint" class="hint" aria-hidden="true">What is your video about?</span>
+<span id="topic-error" class="error-message" aria-live="polite"></span>
+</div>
+<div class="form-group">
+<label for="title">Video Title <span class="required" aria-hidden="true">*</span></label>
+<input type="text" id="title" name="title" required minlength="5" maxlength="100" placeholder="e.g. Meet the Magic Dinosaur! 🦖" aria-describedby="title-hint title-error">
+<span id="title-hint" class="hint" aria-hidden="true">The bold text that appears on your thumbnail</span>
+<span id="title-error" class="error-message" aria-live="polite"></span>
+</div>
+<div class="form-actions">
+<button type="button" id="btn-regenerate" class="btn btn-secondary">Regenerate Preview</button>
+<button type="button" id="btn-reset" class="btn btn-outline">Reset</button>
+</div>
+<div class="consent-note" id="consent-note" role="region" aria-label="Storage preference">
+<p><input type="checkbox" id="remember-prefs" name="remember-prefs" class="checkbox-input">
+<label for="remember-prefs">Remember my last topic and title (saved only in your browser)</label></p>
+</div>
+</form>
+</div>
+<div class="preview-card">
+<div class="preview-header">
+<h3>Thumbnail Preview</h3>
+<div class="preview-status" id="preview-status" aria-live="polite">Ready</div>
+</div>
+<div class="preview-container" role="region" aria-label="Generated thumbnail preview">
+<canvas id="preview-canvas" width="1920" height="1080" aria-label="Kids YouTube thumbnail preview - customizable topic and title"></canvas>
+<div class="loading-overlay" id="loading-overlay">
+<div class="spinner" aria-hidden="true"></div>
+<p>Generating your magical thumbnail...</p>
+</div>
+</div>
+<div class="download-actions">
+<button type="button" id="btn-download-png" class="btn btn-success" aria-label="Download thumbnail as PNG">
+<span class="btn-icon" aria-hidden="true">⬇</span> Download PNG
+</button>
+<button type="button" id="btn-download-jpg" class="btn btn-secondary" aria-label="Download thumbnail as JPG">
+<span class="btn-icon" aria-hidden="true">⬇</span> Download JPG
+</button>
+</div>
+<div class="preview-specs">
+<p><strong>16:9</strong> • YouTube optimized • High resolution</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="features-section">
+<div class="container">
+<h2>Why KidsThumbs?</h2>
+<div class="features-grid">
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">✨</div>
+<h4>Pixar-Inspired Style</h4>
+<p>Cheerful 3D cartoon characters, vibrant colors, and magical scenes that grab attention.</p>
+</article>
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">🎯</div>
+<h4>YouTube Optimized</h4>
+<p>Perfect 16:9 composition using the rule of thirds, designed for click-through rates.</p>
+</article>
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">⚡</div>
+<h4>Instant Download</h4>
+<p>Generate and download your thumbnail in seconds. No design skills required.</p>
+</article>
+</div>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>&copy; 2024 KidsThumbs. Made with ❤️ for kids' content creators.</p>
+<nav class="footer-nav">
+<a href="#generator">Generator</a>
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+</nav>
+</div>
+</footer>
+
+<div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
+<div class="toast-content">
+<span class="toast-icon" aria-hidden="true">✅</span>
+<span class="toast-message" id="toast-message">Thumbnail downloaded!</span>
+</div>
+<button class="toast-close" id="toast-close" aria-label="Dismiss">×</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
